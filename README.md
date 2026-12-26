@@ -18,11 +18,11 @@ These tools were built for real industrial projects. The code and the project da
 
 **Piping support auto-documentation.** One-click generation of the documentation for every piping support in an industrial plant. On a package of about 125 supports, the work went from roughly two days of manual extraction and formatting to about an hour. Built with Dynamo and Python.
 
-**Model viewer for the field (GLB + QR).** Revit models are converted to GLB, hosted on the web and shared through a QR code, so anyone on site can open the 3D model, in augmented reality on a phone, with no software installed. I have used it with clients to review models away from a workstation.
+**Model viewer for the field (GLB + QR).** Revit models are converted to GLB, hosted on the web and shared through a QR code, so anyone on site can open the 3D model, in augmented reality on a phone, with no software installed. I have used it with the client in documentation deliveries and coordination meetings.
 
 ## Currently
 
-- Starting the That Open Company master program (web-based BIM with IFC)
+- Studying That Open Company's master program (web-based BIM with IFC)
 - Building a portfolio around IFC processing, a data API and a web viewer for industrial structures
 
 ## Stack
